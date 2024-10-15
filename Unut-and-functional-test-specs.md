@@ -15,10 +15,10 @@ Expect multiplication(0, 5) to be equal to 0.
 
 **Test Specifications:**
 
-Expect concatOdds([3, 2, 1], [9, 1, 1, 1, 4, 15, -1]) to be equal to [-1, 1, 3, 9, 15].
-Expect concatOdds([4, 6, 8], [10, 12, 14]) to return an empty array. (No odd numbers present)
-Expect concatOdds([], []) to return an empty array. (Empty arrays as input)
-Expect concatOdds([1, 3, 5], [7, 9, 11]) to return [1, 3, 5, 7, 9, 11].
+* Expect concatOdds([3, 2, 1], [9, 1, 1, 1, 4, 15, -1]) to be equal to [-1, 1, 3, 9, 15].
+* Expect concatOdds([4, 6, 8], [10, 12, 14]) to return an empty array. (No odd numbers present)
+* Expect concatOdds([], []) to return an empty array. (Empty arrays as input)
+* Expect concatOdds([1, 3, 5], [7, 9, 11]) to return [1, 3, 5, 7, 9, 11].
 
 
 # Functional tests
